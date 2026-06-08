@@ -236,15 +236,29 @@ function FlyerPreview({ propertyName, displayName, suffix, phone, heroImageUrl }
           <div style={{ fontFamily: "'Montserrat', Arial, sans-serif", fontSize: "13px", fontWeight: 700, color: "#0f2744", marginTop: "2px" }}>{phone}</div>
         </div>
 
-        {/* EHO Logo */}
+        {/* EHO Logo — Equal Housing Opportunity */}
         <div style={{ flexShrink: 0, textAlign: "center" }}>
-          <svg viewBox="0 0 80 100" width="68" height="85">
-            <polygon points="40,4 2,36 12,36 12,78 68,78 68,36 78,36" fill="#0f2744"/>
-            <rect x="28" y="52" width="24" height="26" fill="#f5f5f5"/>
-            <rect x="16" y="40" width="48" height="6" rx="2" fill="white"/>
-            <rect x="16" y="52" width="48" height="6" rx="2" fill="white"/>
-            <text x="40" y="89" textAnchor="middle" fontSize="7.5" fontWeight="bold" fill="#0f2744" fontFamily="Arial, sans-serif">EQUAL HOUSING</text>
-            <text x="40" y="98" textAnchor="middle" fontSize="7.5" fontWeight="bold" fill="#0f2744" fontFamily="Arial, sans-serif">OPPORTUNITY</text>
+          <svg viewBox="0 0 72 90" width="64" height="80" xmlns="http://www.w3.org/2000/svg">
+            {/*
+              Official EHO logo:
+              - House shape: solid black outline (stroke only, white interior)
+              - Equal sign (two horizontal bars) centered inside the house body
+              - "EQUAL HOUSING" and "OPPORTUNITY" text below
+            */}
+            {/* House walls + roof as one closed path */}
+            <path
+              d="M36 4 L68 30 L60 30 L60 68 L12 68 L12 30 L4 30 Z"
+              fill="white"
+              stroke="#1a1a1a"
+              strokeWidth="4.5"
+              strokeLinejoin="miter"
+            />
+            {/* Equal sign — two solid black bars */}
+            <rect x="22" y="40" width="28" height="6" rx="0.5" fill="#1a1a1a"/>
+            <rect x="22" y="52" width="28" height="6" rx="0.5" fill="#1a1a1a"/>
+            {/* Text */}
+            <text x="36" y="79" textAnchor="middle" fontSize="6.8" fontWeight="900" fill="#1a1a1a" fontFamily="Arial, Helvetica, sans-serif" letterSpacing="0.2">EQUAL HOUSING</text>
+            <text x="36" y="88" textAnchor="middle" fontSize="6.8" fontWeight="900" fill="#1a1a1a" fontFamily="Arial, Helvetica, sans-serif" letterSpacing="0.2">OPPORTUNITY</text>
           </svg>
         </div>
       </div>

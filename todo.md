@@ -44,4 +44,4 @@
 ## Quality
 - [x] Write vitest tests for tRPC procedures - all passing
 - [x] Verify flyer matches Walnut Hill sample visually
-- [ ] Save checkpoint and deliver
+- [x] Save checkpoint and deliver
